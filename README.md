@@ -76,9 +76,6 @@ end-to-end tests run the real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-nad](https://github.com/LM1LC3N7/gladys-nad) (same author,
   Apache-2.0).
 
-Hegel is a trademark of its owner, used here only to name the compatible
-products.
-
 ## Releasing
 
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
@@ -90,3 +87,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (hegel-ip-client,
 MIT): [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Hegel and its logo are trademarks of Hegel Music Systems. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hegel Music Systems.

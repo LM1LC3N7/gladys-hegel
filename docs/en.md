@@ -123,3 +123,5 @@ network.
   the other tools connecting to it.
 - No volume steps (`-v.u` / `-v.d`), no display brightness nor standby delay.
 - Never tested with a real device: the real answers may differ.
+
+Hegel and its logo are trademarks of Hegel Music Systems. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hegel Music Systems.

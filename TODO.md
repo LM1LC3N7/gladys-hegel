@@ -223,3 +223,4 @@ up to date at the end of every milestone.
   button or unknown. Store category `multimedia`.
 - No secret anywhere: the Hegel control port has no password; nothing to keep
   out of logs, /data or statuses besides addresses, which are not secret.
+- 2026-12-08 — Logo: permitted; https://www.hegel.com/en/ header logo (images/system/Logo.png, 100x40 white on dark, the only size on the site, copied as is to assets/logo.png and put on a dark card); no terms/brand/press page found (privacy policy only); holder read in the footer: © 2026 Hegel Music Systems.

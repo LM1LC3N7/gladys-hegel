@@ -48,3 +48,5 @@ deadlines, spaced reconnection, poll), the command queue and budget, the
 volume cap on unmute and power on, the `/data` store and the handler wiring
 follow this integration of the same author, under the Apache License 2.0 of
 this repository.
+
+Hegel and its logo are trademarks of Hegel Music Systems. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hegel Music Systems.

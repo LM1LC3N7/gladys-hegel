@@ -129,3 +129,5 @@ votre réseau local.
 - Pas de réglage du volume par pas (`-v.u` / `-v.d`), ni de la luminosité ou
   du délai de mise en veille.
 - Jamais testé avec un vrai appareil : les vraies réponses peuvent différer.
+
+Hegel et son logo sont des marques de Hegel Music Systems. Cette intégration est non officielle, sans lien avec Hegel Music Systems ni approuvée par Hegel Music Systems.
